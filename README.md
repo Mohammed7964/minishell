@@ -121,10 +121,10 @@ The code compiles with `cc -Wall -Wextra -Werror`. The Makefile uses Homebrew's 
 
 ## 👥 Team
 
-| | Login | Part |
-|---|---|---|
-| 🧠 | [**mel-badd**](https://profile.intra.42.fr/users/mel-badd) | Parsing: syntax checks, tokenization, expansion, joining, garbage collector |
-| ⚙️ | [**omaezzem**](https://profile.intra.42.fr/users/omaezzem) | Execution: builtins, pipes, redirections, environment, heredoc expansion |
+| | Login | GitHub | Part |
+|---|---|---|---|
+| 🧠 | [**mel-badd**](https://profile.intra.42.fr/users/mel-badd) | [@Mohammed7964](https://github.com/Mohammed7964) | Parsing: syntax checks, tokenization, expansion, joining, garbage collector |
+| ⚙️ | [**omaezzem**](https://profile.intra.42.fr/users/omaezzem) | [@omaezzem](https://github.com/omaezzem) | Execution: builtins, pipes, redirections, environment, heredoc expansion |
 
 ---
 
