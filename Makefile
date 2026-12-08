@@ -103,8 +103,14 @@ CFLAGS = -Wall -Wextra -Werror
 
 NAME = minishell
 
-READLINE_COMPILE = -I$(shell brew --prefix readline)/include
-READLINE_LINK = -lreadline -L$(shell brew --prefix readline)/lib
+BREW_READLINE := $(shell brew --prefix readline 2>/dev/null)
+ifneq ($(BREW_READLINE),)
+READLINE_COMPILE = -I$(BREW_READLINE)/include
+READLINE_LINK = -lreadline -L$(BREW_READLINE)/lib
+else
+READLINE_COMPILE =
+READLINE_LINK = -lreadline
+endif
 
 all: $(NAME)
 

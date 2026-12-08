@@ -38,7 +38,7 @@
 /usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin:/usr/local/munki:\
 /Library/Apple/usr/bin"
 
-int	g_sig;
+extern int	g_sig;
 
 typedef enum e_type
 {
